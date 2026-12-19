@@ -1,0 +1,5 @@
+.venv/
+__pycache__/
+ECG-dataset/
+old_version/
+results/ecg_raw.csv
