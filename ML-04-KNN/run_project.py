@@ -1,0 +1,35 @@
+import time
+
+import load_data
+import plot_data
+import preprocess
+import knn_model
+import fine_tune
+import knn_test
+
+
+def run_step(name, func):
+    print("\n" + "=" * 60)
+    print(name)
+    print("=" * 60)
+    start = time.time()
+    func()
+    print(">> done in %.1f sec" % (time.time() - start))
+
+
+def main():
+    total = time.time()
+
+    run_step("STEP 1 : Load data", load_data.main)
+    run_step("STEP 2 : Plot data (EDA)", plot_data.main)
+    run_step("STEP 3 : Preprocess", preprocess.main)
+    run_step("STEP 4 : Train baseline KNN", knn_model.main)
+    run_step("STEP 5 : Fine tune parameters", fine_tune.main)
+    run_step("STEP 6 : Test models", knn_test.main)
+
+    print("\nAll steps finished in %.1f sec" % (time.time() - total))
+    print("See results in result_csv/ and result_plot/")
+
+
+if __name__ == "__main__":
+    main()

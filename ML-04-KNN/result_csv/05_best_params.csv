@@ -1,0 +1,2 @@
+knn__n_neighbors,knn__p,knn__weights,best_cv_accuracy
+7,1,distance,0.8479

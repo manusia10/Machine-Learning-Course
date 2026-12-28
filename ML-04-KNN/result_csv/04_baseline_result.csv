@@ -1,0 +1,3 @@
+model,train_accuracy,train_f1,test_accuracy,test_f1
+no_scaling,0.941,0.9301,0.7537,0.6709
+baseline,0.9519,0.9445,0.7904,0.7344

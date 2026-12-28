@@ -1,0 +1,11 @@
+,dtype,count,missing,unique,mean,std,min,max
+Usage_kWh,float64,35040,0,3343,27.3869,33.4444,0.0,157.18
+Lagging_Current_Reactive.Power_kVarh,float64,35040,0,1954,13.0354,16.306,0.0,96.91
+Leading_Current_Reactive_Power_kVarh,float64,35040,0,768,3.8709,7.4245,0.0,27.76
+CO2(tCO2),float64,35040,0,8,0.0115,0.0162,0.0,0.07
+Lagging_Current_Power_Factor,float64,35040,0,5079,80.5781,18.9213,0.0,100.0
+Leading_Current_Power_Factor,float64,35040,0,3366,84.3679,30.4565,0.0,100.0
+NSM,int64,35040,0,96,42750.0,24940.5343,0.0,85500.0
+WeekStatus,str,35040,0,2,,,,
+Day_of_week,str,35040,0,7,,,,
+Load_Type,str,35040,0,3,,,,
